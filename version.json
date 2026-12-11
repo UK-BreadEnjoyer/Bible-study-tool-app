@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.12/study-tool-1.0.12.apk",
-  "sha256": "2161a232222a240ff8d86ac7c1b6369f440d21eada0eb1c44cab263bf9ab06f3",
-  "sizeBytes": 4598812,
-  "notes": "Dictionaries + daily words for every language (set-up window downloads one thing at a time), Home freeze/out-of-memory fixed, updates checked first on their own full screen, Italian book names, new icon. Your data and account are kept.",
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.13/study-tool-1.0.13.apk",
+  "sha256": "03288affeca544301436a3cebe1b842c9893ae260e0d9eade93d3e5c7473be11",
+  "sizeBytes": 4602306,
+  "notes": "Proper loading screen (icon, spinner, stage, elapsed time) and the real fix for slow opening: downloaded Bibles/reference data split into their own file that only loads when you open the Bible, so your study data opens fast on its own. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
