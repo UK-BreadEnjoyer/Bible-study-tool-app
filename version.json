@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.8/study-tool-1.0.8.apk",
-  "sha256": "77067000cb92d415d99416ea42caf1c8c7f8a19ab6034526c42aeb78c45b1f01",
-  "sizeBytes": 4294617,
-  "notes": "More language fixes: Japanese words look their meaning up when tapped instead of showing Chinese character meanings; Cantonese daily slang never shows Mandarin pinyin or saves it as Jyutping; Stats pronunciation scores properly for Latin-letter languages like Spanish; the Chinese flashcards sync bar only shows for Mandarin; article audio is never fetched in English by default. Includes 1.0.7's whole-app language support. Your data and account are kept.",
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.9/study-tool-1.0.9.apk",
+  "sha256": "d783b8651eed22a573c60f1782631568b3b91224c53018d170a91f63c3b51146",
+  "sizeBytes": 4295356,
+  "notes": "Fixes the app sitting frozen behind the What's new pop-up after updating. Background checks now wait until the pop-up is closed, and the pop-up closes by tapping outside it too. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
