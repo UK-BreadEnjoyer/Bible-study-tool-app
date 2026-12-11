@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 16,
-  "versionName": "1.0.15",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.15/study-tool-1.0.15.apk",
-  "sha256": "0c18ebd2ea0f69e436b6a2ef29f27408e53209b436eca2a611db75be28826b63",
-  "sizeBytes": 4667696,
-  "notes": "New blue app icon \u2014 open book with JW and language glyphs in the corners.",
+  "versionCode": 17,
+  "versionName": "1.0.16",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.16/study-tool-1.0.16.apk",
+  "sha256": "aa74c6d8c61ac38a814a372b8c5e81ef19436ad4ba7d7a76b01ae416962a8868",
+  "sizeBytes": 4669995,
+  "notes": "Audio downloads fixed; reading-mode punctuation on its own flash; paragraph quizzes about the paragraph's sentences.",
   "minSupportedVersionCode": 2
 }
