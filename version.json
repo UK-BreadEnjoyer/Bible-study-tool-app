@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 11,
-  "versionName": "1.0.10",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.10/study-tool-1.0.10.apk",
-  "sha256": "d68ea9bcf7343cd3535d4bd956848afc4f51e2a8c136d413c635d1ecd0b29de8",
-  "sizeBytes": 4297757,
-  "notes": "Fixes \u201cYour study didn't load\u201d after the freeze: saves are atomic with a backup kept, a damaged saved file is restored or recovered on open, and load errors say the real reason instead of blaming your connection. Your data and account are kept.",
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.11/study-tool-1.0.11.apk",
+  "sha256": "b22e0a5957c6d7c54ddc1c8dfbec38c2e3f3c66a179f187ec5357c84c646237e",
+  "sizeBytes": 4299839,
+  "notes": "Fixes the freeze on the update screen: Later and \u2715 always work, even while downloading, the download runs in the background so you can keep using the app, and if it stalls it stops itself instead of sitting on Updating\u2026 for ever. Background checks wait while the update card is up, and saving/fetching work is split into small pieces so taps always register. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
