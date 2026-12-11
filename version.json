@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.11/study-tool-1.0.11.apk",
-  "sha256": "b22e0a5957c6d7c54ddc1c8dfbec38c2e3f3c66a179f187ec5357c84c646237e",
-  "sizeBytes": 4299839,
-  "notes": "Fixes the freeze on the update screen: Later and \u2715 always work, even while downloading, the download runs in the background so you can keep using the app, and if it stalls it stops itself instead of sitting on Updating\u2026 for ever. Background checks wait while the update card is up, and saving/fetching work is split into small pieces so taps always register. Your data and account are kept.",
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.12/study-tool-1.0.12.apk",
+  "sha256": "2161a232222a240ff8d86ac7c1b6369f440d21eada0eb1c44cab263bf9ab06f3",
+  "sizeBytes": 4598812,
+  "notes": "Dictionaries + daily words for every language (set-up window downloads one thing at a time), Home freeze/out-of-memory fixed, updates checked first on their own full screen, Italian book names, new icon. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
