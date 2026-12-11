@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 19,
-  "versionName": "1.0.18",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.18/study-tool-1.0.18.apk",
-  "sha256": "d62ae3b7ccfe86a3ef442fa8a5dae6e29791a2c1b622c365ab87b06391d435a9",
-  "sizeBytes": 4673745,
-  "notes": "Feedback sends directly; real screenshots; download queue with % bar; Home quick buttons.",
+  "versionCode": 20,
+  "versionName": "1.0.19",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.19/study-tool-1.0.19.apk",
+  "sha256": "95ddecf582c3219ac95c0703a62d4ebf156ac6ce6cf58bb3c6c75e714b8af310",
+  "sizeBytes": 4676142,
+  "notes": "Comic default font; font pop-up anchored to button; split screen keeps current tab; tabs remember place; Android back in-app.",
   "minSupportedVersionCode": 2
 }
