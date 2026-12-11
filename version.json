@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.6/study-tool-1.0.6.apk",
-  "sha256": "6a76c2d1d7464e6924d2b2c54fea72fc59e1bbee2a5ed0b450f7f6380fba94a6",
-  "sizeBytes": 4289700,
-  "notes": "Export to JW Library works on the phone now — the file saves straight into your Downloads folder. The daily word has a definition again, the player bar's loop button is gone (repeat is still in its ⋯ menu), its ✕ close button is back, and the grid button has a clear outline. Your data and account are kept.",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.7/study-tool-1.0.7.apk",
+  "sha256": "b3fbaada8606fcc2e4c56454dc4e3cb3afb890731288a1c7bfa24bf8274ac4e9",
+  "sizeBytes": 4294209,
+  "notes": "The whole app follows the language you pick now. The Bible tab shows the Bible in your selected language and asks you to download it if it isn't in yet — never another language's Bible. Meetings switches with your language and fetches that language's Watchtower and Life and Ministry from JW.org, with Spanish, French, German, Portuguese, Italian, Dutch, Polish, Russian, Korean, Afrikaans and Haitian Creole wired up too. Tagalog and Japanese have a daily word, and daily text, JW.org search and Bible downloads work in the extra languages. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
