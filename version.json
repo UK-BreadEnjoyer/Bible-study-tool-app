@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.5/study-tool-1.0.5.apk",
-  "sha256": "b80081744d615a4af49ab5b0c6632f8c22e9285ab558ae55e647b05deb6136bd",
-  "sizeBytes": 4288034,
-  "notes": "Pressing a verse now plays that verse: in chapters whose recording has no verse timings of its own (like the Chinese recording of Genesis), the footnotes after the last verse were being counted when working out where each verse sits in the recording, so every verse played the one before it and verse 1 played the spoken title. Fixed. Your data and account are kept.",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.6/study-tool-1.0.6.apk",
+  "sha256": "6a76c2d1d7464e6924d2b2c54fea72fc59e1bbee2a5ed0b450f7f6380fba94a6",
+  "sizeBytes": 4289700,
+  "notes": "Export to JW Library works on the phone now — the file saves straight into your Downloads folder. The daily word has a definition again, the player bar's loop button is gone (repeat is still in its ⋯ menu), its ✕ close button is back, and the grid button has a clear outline. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
