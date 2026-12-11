@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.16/study-tool-1.0.16.apk",
-  "sha256": "aa74c6d8c61ac38a814a372b8c5e81ef19436ad4ba7d7a76b01ae416962a8868",
-  "sizeBytes": 4669995,
-  "notes": "Audio downloads fixed; reading-mode punctuation on its own flash; paragraph quizzes about the paragraph's sentences.",
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.17/study-tool-1.0.17.apk",
+  "sha256": "c5215ea5d8691f1f0e82b6486d220697f56f55b27dbfc64b278bb1be592f3fff",
+  "sizeBytes": 4671522,
+  "notes": "Daily pictures back; Daily Labs on Home; Learn tab, Meetings inside Study.",
   "minSupportedVersionCode": 2
 }
