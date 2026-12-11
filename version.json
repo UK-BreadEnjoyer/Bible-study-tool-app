@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.2/study-tool-1.0.2.apk",
-  "sha256": "bbd0c1388a5fce2bb27e97178a421d654d8926276a8d42b115fb178cdaa7eac9",
-  "sizeBytes": 4278506,
-  "notes": "Fixes JW.org fetching in the APK and chat scrolling with a screenshot attached.",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.3/study-tool-1.0.3.apk",
+  "sha256": "88a34df279c731d71cadb630363a24da764fb0140fece3adf3bbabfeea38a3ff",
+  "sizeBytes": 4283742,
+  "notes": "Full-screen chat, Bible chapter play at the top, player menu and repeat, bottom bar always there, Meetings checks JW.org on open and on pull-down, and in-app updates. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
