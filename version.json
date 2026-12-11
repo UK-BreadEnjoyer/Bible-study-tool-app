@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.4/study-tool-1.0.4.apk",
-  "sha256": "916f35ac29a8c57a3218f946725e4e8a62493a80f1f93f8ea1c06f78b9a776bb",
-  "sizeBytes": 4287682,
-  "notes": "Study Tool now appears in JW Library's backup share list: create a backup in JW Library, share it to Study Tool, confirm, and your underlinings, notes, bookmarks, tags and answer-box comments import. Opening a .jwlibrary file offers Study Tool too. Your data and account are kept.",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.5/study-tool-1.0.5.apk",
+  "sha256": "b80081744d615a4af49ab5b0c6632f8c22e9285ab558ae55e647b05deb6136bd",
+  "sizeBytes": 4288034,
+  "notes": "Pressing a verse now plays that verse: in chapters whose recording has no verse timings of its own (like the Chinese recording of Genesis), the footnotes after the last verse were being counted when working out where each verse sits in the recording, so every verse played the one before it and verse 1 played the spoken title. Fixed. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
