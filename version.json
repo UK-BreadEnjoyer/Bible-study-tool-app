@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.7/study-tool-1.0.7.apk",
-  "sha256": "b3fbaada8606fcc2e4c56454dc4e3cb3afb890731288a1c7bfa24bf8274ac4e9",
-  "sizeBytes": 4294209,
-  "notes": "The whole app follows the language you pick now. The Bible tab shows the Bible in your selected language and asks you to download it if it isn't in yet — never another language's Bible. Meetings switches with your language and fetches that language's Watchtower and Life and Ministry from JW.org, with Spanish, French, German, Portuguese, Italian, Dutch, Polish, Russian, Korean, Afrikaans and Haitian Creole wired up too. Tagalog and Japanese have a daily word, and daily text, JW.org search and Bible downloads work in the extra languages. Your data and account are kept.",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.8/study-tool-1.0.8.apk",
+  "sha256": "77067000cb92d415d99416ea42caf1c8c7f8a19ab6034526c42aeb78c45b1f01",
+  "sizeBytes": 4294617,
+  "notes": "More language fixes: Japanese words look their meaning up when tapped instead of showing Chinese character meanings; Cantonese daily slang never shows Mandarin pinyin or saves it as Jyutping; Stats pronunciation scores properly for Latin-letter languages like Spanish; the Chinese flashcards sync bar only shows for Mandarin; article audio is never fetched in English by default. Includes 1.0.7's whole-app language support. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
