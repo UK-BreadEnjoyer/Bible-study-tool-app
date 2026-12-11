@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.13/study-tool-1.0.13.apk",
-  "sha256": "03288affeca544301436a3cebe1b842c9893ae260e0d9eade93d3e5c7473be11",
-  "sizeBytes": 4602306,
-  "notes": "Proper loading screen (icon, spinner, stage, elapsed time) and the real fix for slow opening: downloaded Bibles/reference data split into their own file that only loads when you open the Bible, so your study data opens fast on its own. Your data and account are kept.",
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.14/study-tool-1.0.14.apk",
+  "sha256": "f57edb5a6b6e7636b847f3510e94943a6e437bb67b4ad00c373cab91c8c0d760",
+  "sizeBytes": 4613140,
+  "notes": "Storage rebuilt: your study data lives in on-disk storage instead of being loaded whole into memory \u2014 faster opening, far less memory, data and account kept. Plus a smoothness pass over every tab and menu animations.",
   "minSupportedVersionCode": 2
 }
