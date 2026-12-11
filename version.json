@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.14/study-tool-1.0.14.apk",
-  "sha256": "f57edb5a6b6e7636b847f3510e94943a6e437bb67b4ad00c373cab91c8c0d760",
-  "sizeBytes": 4613140,
-  "notes": "Storage rebuilt: your study data lives in on-disk storage instead of being loaded whole into memory \u2014 faster opening, far less memory, data and account kept. Plus a smoothness pass over every tab and menu animations.",
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.15/study-tool-1.0.15.apk",
+  "sha256": "0c18ebd2ea0f69e436b6a2ef29f27408e53209b436eca2a611db75be28826b63",
+  "sizeBytes": 4667696,
+  "notes": "New blue app icon \u2014 open book with JW and language glyphs in the corners.",
   "minSupportedVersionCode": 2
 }
