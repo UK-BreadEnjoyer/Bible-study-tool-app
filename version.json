@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "package": "com.cameron.studytool",
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.9/study-tool-1.0.9.apk",
-  "sha256": "d783b8651eed22a573c60f1782631568b3b91224c53018d170a91f63c3b51146",
-  "sizeBytes": 4295356,
-  "notes": "Fixes the app sitting frozen behind the What's new pop-up after updating. Background checks now wait until the pop-up is closed, and the pop-up closes by tapping outside it too. Your data and account are kept.",
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "downloadUrl": "https://github.com/UK-BreadEnjoyer/Bible-study-tool-app/releases/download/v1.0.10/study-tool-1.0.10.apk",
+  "sha256": "d68ea9bcf7343cd3535d4bd956848afc4f51e2a8c136d413c635d1ecd0b29de8",
+  "sizeBytes": 4297757,
+  "notes": "Fixes \u201cYour study didn't load\u201d after the freeze: saves are atomic with a backup kept, a damaged saved file is restored or recovered on open, and load errors say the real reason instead of blaming your connection. Your data and account are kept.",
   "minSupportedVersionCode": 2
 }
